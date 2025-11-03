@@ -1,0 +1,16 @@
+{
+  "name": "ai-dev-platform",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel --stream -r run dev",
+    "build": "pnpm --parallel --stream -r run build",
+    "dev:backend": "pnpm --filter backend run start:dev",
+    "dev:frontend": "pnpm --filter webview-ui run dev"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.20",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5",
+    "typescript": "^5.3.3"
+  }
+}
